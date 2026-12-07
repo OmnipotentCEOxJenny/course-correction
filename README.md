@@ -4,6 +4,12 @@ Course Correction has an AI review courses, tests, quizzes, workbooks, answer ke
 
 ![Course Correction logo](assets/logo.png)
 
+## Demo
+
+![Course Correction local terminal demo](demos/course-correction.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. It is a file walkthrough: this plugin is skill and rule files that a host AI app follows, so there is no executable code to run; the GIF shows its real files and its real front-matter check.
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-20: v1.1.6 adds multi-language answers and 20 translated summaries (machine-made, not yet native-reviewed); full re-test PASS.
